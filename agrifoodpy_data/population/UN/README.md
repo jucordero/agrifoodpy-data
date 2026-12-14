@@ -5,11 +5,12 @@ Data can be downloaded from the [World Population Prospects data portal](https:/
 
 ### Available datasets
 
--**UN** Population for each region, year and projection scenario
+-**UN** Population for each region, year and projection scenario (Legacy dataset)
+-**WPP** Population for each region, year and projection scenario
 
 # Licence
 
-Data files containing UN population metrics (`UN.nc`) are derived from the 
+Data files containing UN population metrics (`UN.nc`, `WPP_####.nc`) are derived from the 
 United Nations World Population Prospects, produced by the United Nations, 
 Department of Economic and Social Affairs (UN DESA), Population Division.
 

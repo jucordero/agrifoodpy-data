@@ -14,9 +14,15 @@ available = [
     "Population_FAOSTAT_FBS_v20240719",
     "Population_FAOSTAT_FBS_v20251028",
     "Population_FAOSTAT_FBS_v20261123",
+    "WPP",
+    "WPP_v2022",
+    "WPP_v2024",
 ]
+
+# Aliases for default versions of datasets
 aliases = {
-    "Population_FAOSTAT_FBS": "Population_FAOSTAT_FBS_v20261123"
+    "Population_FAOSTAT_FBS": "Population_FAOSTAT_FBS_v20261123",
+    "WPP": "WPP_v2024"
 }
 
 data_dir = os.path.join(os.path.dirname(__file__), 'data/' )
